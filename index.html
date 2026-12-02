@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nautical Formulas &amp; Free NOAA Tide Embed Widgets — BoatCalculators</title>
+  <meta name="description" content="Open reference of practical nautical formulas (hull speed, anchor scope, Rule of Twelfths, fuel burn) and free zero-tracking NOAA tide widgets for marinas and yacht clubs." />
+  <style>
+    :root { --ink:#0c2340; --ink2:#2a3f57; --muted:#5c7087; --line:#d8e3ee; --bg:#f7fafd; --blue:#1d528f; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:#fff; line-height:1.6; }
+    header { background:linear-gradient(135deg,#0c2340,#1d528f); color:#fff; padding:44px 20px; }
+    .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+    header h1 { margin:0 0 10px; font-size:clamp(26px,4vw,38px); line-height:1.15; }
+    header p { margin:0; color:#d7e7fa; max-width:680px; font-size:17px; }
+    main { padding:32px 0 60px; }
+    h2 { margin:34px 0 12px; padding-bottom:6px; border-bottom:1px solid var(--line); font-size:22px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:16px 0; }
+    .card { border:1px solid var(--line); border-radius:10px; padding:16px; background:var(--bg); }
+    .card h3 { margin:0 0 6px; font-size:17px; }
+    .card p { margin:0 0 10px; font-size:14.5px; color:var(--ink2); }
+    code, pre { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; background:#eef4fa; border-radius:6px; }
+    code { padding:2px 6px; font-size:13.5px; }
+    pre { padding:14px; overflow-x:auto; font-size:13px; border:1px solid var(--line); }
+    a { color:var(--blue); font-weight:600; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    table { width:100%; border-collapse:collapse; margin:14px 0; font-size:15px; }
+    th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); }
+    th { background:var(--bg); color:var(--ink2); font-size:13.5px; }
+    footer { border-top:1px solid var(--line); padding:22px 0; color:var(--muted); font-size:14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Nautical Formulas &amp; Free NOAA Tide Widgets</h1>
+      <p>Open engineering formulas and zero-tracking embed snippets maintained by <a href="https://boatcalculators.com/" style="color:#fff;text-decoration:underline;">BoatCalculators.com</a> for recreational skippers, marinas, and yacht clubs.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h2>1. Core Boating Formulas</h2>
+    <table>
+      <thead>
+        <tr><th>Calculation</th><th>Standard Formula</th><th>Interactive Browser Tool</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Travel Time (hours)</strong></td>
+          <td><code>Time = Distance (NM) / Speed (knots)</code></td>
+          <td><a href="https://boatcalculators.com/boat-travel-time-calculator/">Boat Travel Time Calculator</a></td>
+        </tr>
+        <tr>
+          <td><strong>Over-Water Route Miles</strong></td>
+          <td>Maritime coastline routing (1 NM = 1.15078 statute mi)</td>
+          <td><a href="https://boatcalculators.com/sea-distance-calculator/">Sea Distance Calculator</a></td>
+        </tr>
+        <tr>
+          <td><strong>Trip Fuel Burn &amp; Reserve</strong></td>
+          <td><code>Fuel = (Distance / Speed) × GPH × 1.10</code> (rule of thirds for offshore)</td>
+          <td><a href="https://boatcalculators.com/boat-fuel-calculator/">Boat Fuel Calculator</a></td>
+        </tr>
+        <tr>
+          <td><strong>Displacement Hull Speed</strong></td>
+          <td><code>V (knots) = 1.34 × √LWL (ft)</code></td>
+          <td><a href="https://boatcalculators.com/hull-speed-calculator/">Hull Speed Calculator</a></td>
+        </tr>
+        <tr>
+          <td><strong>Anchor Scope</strong></td>
+          <td><code>Rode = (Water Depth + Bow Height) × Scope Ratio</code> (5:1 to 7:1)</td>
+          <td><a href="https://boatcalculators.com/anchor-scope-calculator/">Anchor Scope Calculator</a></td>
+        </tr>
+        <tr>
+          <td><strong>Rule of Twelfths (Tides)</strong></td>
+          <td>Hourly rise/fall fractions: <code>1/12, 2/12, 3/12, 3/12, 2/12, 1/12</code></td>
+          <td><a href="https://boatcalculators.com/tide-calculator/">Tide Height Calculator</a></td>
+        </tr>
+        <tr>
+          <td><strong>Port-to-Port Passage ETA</strong></td>
+          <td>Sea-lane distance / service speed in knots</td>
+          <td><a href="https://boatcalculators.com/port-to-port-distance-calculator/">Port-to-Port Distance Calculator</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>2. Free Zero-Tracking NOAA Tide Widget for Marinas &amp; Yacht Clubs</h2>
+    <p>Coastal clubs, marinas, and fishing charters can embed live NOAA CO-OPS high/low tide predictions in two lines of HTML. The widget serves static monthly JSON files, sets zero cookies, shows zero ads, and sends zero analytics requests.</p>
+    <p>Browse active US harbor charts at <a href="https://boatcalculators.com/tides/">boatcalculators.com/tides/</a> or pick a harbor in the live builder at <a href="https://boatcalculators.com/embed/tides/">boatcalculators.com/embed/tides/</a>.</p>
+
+<pre>&lt;iframe src="https://boatcalculators.com/embed/tides/?place=charleston-sc"
+  title="Charleston, SC tide times" width="100%" height="300"
+  style="border:0;max-width:420px" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p style="font-size:13px"&gt;&lt;a href="https://boatcalculators.com/tides/charleston-sc/"&gt;Tide times by BoatCalculators&lt;/a&gt;&lt;/p&gt;</pre>
+
+    <p>Currently active harbor slugs include <code>charleston-sc</code>, <code>hilton-head-sc</code>, <code>myrtle-beach-sc</code>, <code>daytona-beach-fl</code>, <code>st-augustine-fl</code>, <code>fernandina-beach-fl</code>, <code>new-smyrna-beach-fl</code>, <code>sebastian-inlet-fl</code>, <code>sanibel-island-fl</code>, <code>oak-island-nc</code>, <code>wrightsville-beach-nc</code>, <code>san-diego-ca</code>, and <code>seattle-wa</code>.</p>
+
+    <h2>3. More Free Browser Utilities</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Sea Distance Map</h3>
+        <p>Tap two harbors or water waypoints to route around coastlines and estimate time and fuel.</p>
+        <a href="https://boatcalculators.com/sea-distance-calculator/">Open Sea Distance Calculator →</a>
+      </div>
+      <div class="card">
+        <h3>1-Page Printable Float Plan</h3>
+        <p>Fill in vessel, crew, route, and shore contacts strictly in your browser — nothing is sent or saved.</p>
+        <a href="https://boatcalculators.com/float-plan/">Open Float Plan Generator →</a>
+      </div>
+      <div class="card">
+        <h3>Bahamas Boating Routes</h3>
+        <p>Gulf Stream crossing distances from Miami, Fort Lauderdale, and Palm Beach to Bimini, West End, and Nassau.</p>
+        <a href="https://boatcalculators.com/bahamas/">Open Bahamas Distance Guide →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Reference formulas and public NOAA CO-OPS data links maintained by <a href="https://boatcalculators.com/">BoatCalculators.com</a>. Always verify against official charts and local notices before navigating.
+    </div>
+  </footer>
+</body>
+</html>
